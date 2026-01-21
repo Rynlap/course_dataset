@@ -1,0 +1,11 @@
+Sample	Kallisto_mqc-generalstats-kallisto-percent_aligned	FastQC_mqc-generalstats-fastqc-percent_gc	FastQC_mqc-generalstats-fastqc-avg_sequence_length	Kallisto_mqc-generalstats-kallisto-pseudoaligned_reads	FastQC_mqc-generalstats-fastqc-percent_duplicates	FastQC_mqc-generalstats-fastqc-median_sequence_length	FastQC_mqc-generalstats-fastqc-percent_fails	FastQC_mqc-generalstats-fastqc-total_sequences
+SRR8668755_10K_subsample	54.190000000000005	50.0	74.4869	5419.0	12.989999999999995	75	10.0	10000.0
+SRR8668756_10K_subsample	69.83	48.0	74.3183	6983.0	6.810000000000002	75	10.0	10000.0
+SRR8668757_10K_subsample	49.39	47.0	74.4711	4939.0	8.219999999999999	75	10.0	10000.0
+SRR8668758_10K_subsample	63.29	49.0	72.7371	6329.0	7.829999999999998	75	10.0	10000.0
+SRR8668759_10K_subsample	48.69	57.0	72.7883	4869.0	20.909999999999997	75	30.0	10000.0
+SRR8668769_10K_subsample	68.13	53.0	74.4802	6813.0	12.25	75	20.0	10000.0
+SRR8668771_10K_subsample	53.03	52.0	74.5171	5303.0	13.510000000000005	75	20.0	10000.0
+SRR8668772_10K_subsample	55.279999999999994	50.0	74.479	5528.0	11.579999999999998	75	20.0	10000.0
+SRR8668773_10K_subsample	65.45	50.0	74.4618	6545.0	8.840000000000003	75	20.0	10000.0
+SRR8668774_10K_subsample	59.18	49.0	73.8314	5918.0	8.829999999999998	75	20.0	10000.0

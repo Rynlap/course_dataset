@@ -1,0 +1,13 @@
+{
+	"n_targets": 328868,
+	"n_bootstraps": 0,
+	"n_processed": 1000000,
+	"n_pseudoaligned": 534581,
+	"n_unique": 103851,
+	"p_pseudoaligned": 53.5,
+	"p_unique": 10.4,
+	"kallisto_version": "0.46.2",
+	"index_version": 10,
+	"start_time": "Wed Jan 14 00:47:04 2026",
+	"call": "kallisto quant -i Homo_sapiens.GRCh38.cdna.all.index -o test -t 12 --single -l 250 -s 30 SRR8668755_1M_subsample.fastq.gz"
+}
